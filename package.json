@@ -68,7 +68,6 @@
     "svgo": "2.8.4",
     "@eslint/plugin-kit": "0.6.1",
     "rollup": ">=4.59.0",
-    "handlebars": ">=4.7.9",
     "brace-expansion": "5.0.12",
     "postcss": "^8.5.18",
     "micromatch/picomatch": ">=2.3.2",
@@ -88,7 +87,9 @@
     "nanoid": "3.3.18",
     "colord": "2.9.4",
     "**/@microsoft/tsdoc-config/ajv": "8.18.0",
-    "**/@rushstack/node-core-library/ajv": "8.18.0"
+    "**/@rushstack/node-core-library/ajv": "8.18.0",
+    "cross-spawn": "7.1.2",
+    "handlebars": "4.7.10"
   },
   "peerDependencies": {
     "@mui/material": "^5.0.0",
@@ -178,6 +179,8 @@
     },
     "@rushstack/node-core-library": {
       "ajv": "8.18.0"
-    }
+    },
+    "cross-spawn": "7.1.2",
+    "handlebars": "4.7.10"
   }
 }
