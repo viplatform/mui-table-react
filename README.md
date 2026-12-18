@@ -292,7 +292,7 @@ const ServerSideTable = () => {
 
 ### Prerequisites
 
-- Node.js 20.x or higher
+- Node.js 24 (see `.nvmrc`)
 - Yarn or npm
 
 ### Setup
